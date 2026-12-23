@@ -222,6 +222,17 @@ export const projectsData = {
   subtitle: "Some things I've built",
   items: [
     {
+      id: 7,
+      title: "KYC360 – Unified Verification & Compliance Platform",
+      description:
+        "A multi-tenant KYC/AML compliance platform with admin, tenant and investor portals. Covers identity verification and AML screening, dynamic KYC onboarding forms, PEP/EDD risk decisions, report exports and tenant billing, in Arabic and English.",
+      image: "/assets/kyc360-project.png",
+      technologies: ["React.js", "TypeScript", "React Query", "Zustand", "React Hook Form", "Zod", "Tailwind CSS", "i18n"],
+      liveUrl: "https://kyc360.app/",
+      githubUrl: "",
+      featured: true,
+    },
+    {
       id: 1,
       title: "Liqaa-25",
       description:
@@ -241,7 +252,7 @@ export const projectsData = {
       technologies: ["Next.js", "TypeScript", "SASS", "Ant Design", "Axios", "i18n"],
       liveUrl: "https://www.balaconah.com/",
       githubUrl: "#",
-      featured: true,
+      featured: false,
     },
     {
       id: 3,
@@ -263,6 +274,17 @@ export const projectsData = {
       technologies: ["React.js", "TypeScript", "React Query", "Zustand", "Recharts", "Axios", "Shadcn/ui", "Tailwind CSS", "React Hook Form", "Zod", "Vite"],
       liveUrl: "https://crowdanalyzer.com/media-intelligence/",
       githubUrl: "#",
+      featured: false,
+    },
+    {
+      id: 6,
+      title: "Apollo Mena",
+      description:
+        "Marketing website and content management platform for a MENA influencer agency, built from scratch. An Arabic-first, right-to-left public site with incremental static regeneration, backed by a Payload CMS admin with Lexical rich-text editing.",
+      image: "/assets/apollo-mena-project.png",
+      technologies: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Payload CMS", "Supabase", "GSAP"],
+      liveUrl: "https://www.apollomena.com/",
+      githubUrl: "",
       featured: false,
     },
     {
