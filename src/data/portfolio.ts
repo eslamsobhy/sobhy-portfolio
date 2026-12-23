@@ -6,12 +6,12 @@ export const siteConfig = {
   location: "Cairo, Egypt",
   bio: "I craft pixel-perfect, performant, and accessible user interfaces that bring ideas to life. With a passion for clean code and smooth interactions, I turn complex problems into elegant digital experiences.",
   // Update this to your actual external resume URL
-  resumeUrl: "https://docs.google.com/document/d/1EUJC6gkb2LQOrbvjfbZYCWYNJYvhSJ2qE2YNCwTU_a8/edit?usp=sharing",
+  resumeUrl: "https://docs.google.com/document/d/1dPPD1PN2vMyX5-hzJDcj4zijxcZo8zE8IN_qYs2zsW4/edit?usp=sharing",
   avatarUrl: "/avatar.jpg",
   socialLinks: [
     { label: "GitHub", url: "https://github.com/eslamsobhy", icon: "github" },
     { label: "LinkedIn", url: "https://www.linkedin.com/in/eslam-sobhii/", icon: "linkedin" },
-    { label: "Resume", url: "https://docs.google.com/document/d/1EUJC6gkb2LQOrbvjfbZYCWYNJYvhSJ2qE2YNCwTU_a8/edit?usp=sharing", icon: "resume" },
+    { label: "Resume", url: "https://docs.google.com/document/d/1dPPD1PN2vMyX5-hzJDcj4zijxcZo8zE8IN_qYs2zsW4/edit?usp=sharing", icon: "resume" },
     // { label: "Twitter", url: "https://twitter.com", icon: "twitter" },
   ],
 };
@@ -116,16 +116,32 @@ export const experienceData = {
   subtitle: "My professional journey",
   items: [
     {
-      id: 1,
-      role: "Front-End Developer",
-      company: "Crowd Analyzer",
-      period: "Mar 2024 – Present",
+      id: 4,
+      role: "Front-End Engineer",
+      company: "EON Tech",
+      period: "Aug 2026 – Present",
       description: [
-        "Owned greenfield app initiatives end-to-end — from product discovery and architecture to delivery and iteration.",
-        "Implemented a scalable design system to ensure UI consistency, faster delivery, and a polished UX across the platform.",
-        "Performance-first mindset: introduced virtualized infinite scrolling for large listings, reducing memory usage by 85% while keeping interactions smooth.",
+        "Built three production front ends for a multi-tenant KYC/AML SaaS platform: an admin portal, a tenant portal and an investor portal, using React 19, TypeScript, TanStack Query, Zustand, React Hook Form/Zod and Tailwind CSS.",
+        "Delivered core compliance features: identity verification and AML screening with Shufti Pro, potential-match review, PEP/EDD risk decisions, a dynamic form builder for KYC onboarding, and KYC/screening report exports.",
+        "Built tenant management and billing tools: tenant approval, suspension and reactivation, quotas, VAT invoicing, and fine-grained role-based permissions and feature flags across dashboards, data sources, products and audit logs.",
+        "Made all three portals bilingual (Arabic/English with right-to-left layout) and consistent: shared data tables, unified date and time-zone formatting, dark mode, two-factor authentication and password flows.",
       ],
-      technologies: ["React", "Next.js", "TypeScript", "Tailwind CSS", "SASS", "Git & Github"],
+      technologies: ["React", "TypeScript", "React Query", "Zustand", "React Hook Form", "Zod", "Tailwind CSS", "i18n"],
+    },
+    {
+      id: 1,
+      role: "Front-End Engineer",
+      company: "Crowd Analyzer",
+      period: "Mar 2024 – Jul 2026",
+      description: [
+        "Developed and maintained large-scale analytics platforms delivering real-time social media insights and event monitoring dashboards using React, TypeScript, TanStack Query, and Zustand.",
+        "Reduced application memory usage by 85% through virtualization and advanced rendering optimizations, improving performance for data-intensive views.",
+        "Drove technical decisions and proof-of-concept initiatives, helping identify and adopt scalable frontend architectures, libraries, and development practices.",
+        "Designed and expanded the frontend design system by building 20+ reusable components and standardizing a shared icon library, improving development efficiency and UI consistency.",
+        "Applied performance optimization techniques including code splitting, lazy loading, caching strategies, and efficient state management to enhance user experience and resource utilization.",
+        "Led knowledge-sharing initiatives on advanced TanStack Query patterns, improving data-fetching consistency and frontend development practices across the team.",
+      ],
+      technologies: ["React", "Next.js", "TypeScript", "React Query", "Zustand", "Tailwind CSS", "SASS", "Git & Github"],
     },
     {
       id: 2,
@@ -206,6 +222,17 @@ export const projectsData = {
   subtitle: "Some things I've built",
   items: [
     {
+      id: 7,
+      title: "KYC360 – Unified Verification & Compliance Platform",
+      description:
+        "A multi-tenant KYC/AML compliance platform with admin, tenant and investor portals. Covers identity verification and AML screening, dynamic KYC onboarding forms, PEP/EDD risk decisions, report exports and tenant billing, in Arabic and English.",
+      image: "/assets/kyc360-project.png",
+      technologies: ["React.js", "TypeScript", "React Query", "Zustand", "React Hook Form", "Zod", "Tailwind CSS", "i18n"],
+      liveUrl: "https://kyc360.app/",
+      githubUrl: "",
+      featured: true,
+    },
+    {
       id: 1,
       title: "Liqaa-25",
       description:
@@ -225,7 +252,7 @@ export const projectsData = {
       technologies: ["Next.js", "TypeScript", "SASS", "Ant Design", "Axios", "i18n"],
       liveUrl: "https://www.balaconah.com/",
       githubUrl: "#",
-      featured: true,
+      featured: false,
     },
     {
       id: 3,
@@ -247,6 +274,17 @@ export const projectsData = {
       technologies: ["React.js", "TypeScript", "React Query", "Zustand", "Recharts", "Axios", "Shadcn/ui", "Tailwind CSS", "React Hook Form", "Zod", "Vite"],
       liveUrl: "https://crowdanalyzer.com/media-intelligence/",
       githubUrl: "#",
+      featured: false,
+    },
+    {
+      id: 6,
+      title: "Apollo Mena",
+      description:
+        "Marketing website and content management platform for a MENA influencer agency, built from scratch. An Arabic-first, right-to-left public site with incremental static regeneration, backed by a Payload CMS admin with Lexical rich-text editing.",
+      image: "/assets/apollo-mena-project.png",
+      technologies: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Payload CMS", "Supabase", "GSAP"],
+      liveUrl: "https://www.apollomena.com/",
+      githubUrl: "",
       featured: false,
     },
     {
