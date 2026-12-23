@@ -36,6 +36,8 @@ Open that file, update the values you want, save, and you'll see changes immedia
 
 Below is a breakdown of every section and exactly which object to edit.
 
+> **"Where Am I Now?"** is configured separately in `src/data/whereAmI.ts`: activities and captions, the weekly schedule, the seasonal climate table, and `statusOverride` to pin one activity (e.g. during a holiday).
+
 ---
 
 ### 1. Site-Wide Config (name, socials, etc.)
