@@ -74,7 +74,7 @@ export default function WhereAmINow() {
           <div className="mx-auto mt-4 h-1 w-16 rounded-full bg-emerald-400" />
         </div>
 
-        <div ref={cardRef} className="overflow-hidden rounded-2xl border border-zinc-800 bg-zinc-900/50">
+        <div ref={cardRef} className="mx-auto max-w-[calc((100svh-11rem)*16/9)] overflow-hidden rounded-2xl border border-zinc-800 bg-zinc-900/50">
           {now ? (
             <Status now={now} />
           ) : (

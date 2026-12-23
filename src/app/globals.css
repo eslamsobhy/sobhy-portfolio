@@ -76,6 +76,18 @@ body {
 @keyframes now-ball { 0%, 100% { transform: translate(150px, -70px); } 45% { transform: translate(-30px, 10px); } }
 @keyframes now-blink { 0%, 92%, 100% { transform: scaleY(1); } 95% { transform: scaleY(0.1); } }
 
+/* the floating bot: crosses the screen and back, pausing so it can be clicked */
+.now-patrol { animation: now-patrol 60s ease-in-out infinite alternate; }
+.now-patrol:hover, .now-patrol:focus-within { animation-play-state: paused; }
+.now-hover { animation: now-hover 2.6s ease-in-out infinite alternate; }
+.now-wave { animation: now-wave 1.8s ease-in-out infinite alternate; transform-origin: 46px 50px; }
+
+/* the travel distance leaves room for the bot's width plus both side margins */
+@keyframes now-patrol { to { transform: translateX(calc(var(--now-patrol-room, 13rem) - 100vw)); } }
+@media (min-width: 640px) { .now-patrol { --now-patrol-room: 15rem; } }
+@keyframes now-hover { to { transform: translateY(-6px); } }
+@keyframes now-wave { from { transform: rotate(-14deg); } to { transform: rotate(14deg); } }
+
 @media (prefers-reduced-motion: reduce) {
   [class*="now-"] { animation: none; }
 }

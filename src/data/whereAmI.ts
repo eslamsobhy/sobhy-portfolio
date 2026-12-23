@@ -24,10 +24,12 @@ export const whereAmIData = {
   subtitle: "A peek into my day",
   disclaimer:
     "Not live tracking: this is a cartoon guess based on my usual routine and the typical Cairo season.",
+  /** What the floating bot says to invite visitors to this section. */
+  botMessage: "Do you wanna know where I am now? Click me!",
   city: "Cairo",
   timeZone: "Africa/Cairo",
   /** What I am learning these days, e.g. "System design". Leave empty to hide it. */
-  currentlyStudying: "DSA",
+  currentlyStudying: "BE Development...",
   /** Set to an activity id to pin it (e.g. during a holiday), or null to follow the schedule. */
   statusOverride: null as ActivityId | null,
 };

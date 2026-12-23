@@ -9,12 +9,13 @@ import Projects from "@/components/Projects";
 // import Testimonials from "@/components/Testimonials";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
+import NowBot from "@/components/NowBot";
 
 export default function Home() {
   return (
     <>
       <Navbar />
-      <main>
+      <main className="overflow-x-clip">
         <Hero />
         <About />
         <WhereAmINow />
@@ -26,6 +27,7 @@ export default function Home() {
         <Contact />
       </main>
       <Footer />
+      <NowBot />
     </>
   );
 }
