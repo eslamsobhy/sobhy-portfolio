@@ -299,6 +299,39 @@ export const projectsData = {
       githubUrl: "#",
       featured: false,
     },
+    {
+      id: 8,
+      title: "Bosta Tracking Service",
+      description:
+        "Single-page web application that lets users track their order's shipment using the shipment number provided at checkout.",
+      image: "/assets/bosta-tracking-project.jpg",
+      technologies: ["React.js", "JavaScript", "HTML", "CSS"],
+      liveUrl: "https://tracking-service-app.vercel.app/",
+      githubUrl: "https://github.com/eslamsobhy/tracking-service-app",
+      featured: false,
+    },
+    {
+      id: 9,
+      title: "Omnifood",
+      description:
+        "Fully responsive website for a premium food delivery company that provides healthy and affordable meals, currently in four cities.",
+      image: "/assets/omnifood-project.jpg",
+      technologies: ["HTML", "CSS", "jQuery"],
+      liveUrl: "https://omnifood-xi.vercel.app/",
+      githubUrl: "https://github.com/eslamsobhy/Omnifood",
+      featured: false,
+    },
+    {
+      id: 10,
+      title: "Leon",
+      description:
+        "Fully responsive website template for Leon, an agency specializing in graphic and web design, UI/UX and web development.",
+      image: "/assets/leon-project.jpg",
+      technologies: ["HTML", "CSS"],
+      liveUrl: "https://leon-app.vercel.app/",
+      githubUrl: "https://github.com/eslamsobhy/Leon-app",
+      featured: false,
+    },
     // {
     //   id: 6,
     //   title: "Real-Time Chat App",
